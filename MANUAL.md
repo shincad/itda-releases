@@ -27,17 +27,17 @@
 
 | PC | 받을 파일 | 하는 일 |
 |---|---|---|
-| <b>일반 PC</b> — 사용자가 앞에 앉아서 도움을 받음 | <code>itda.exe</code> 하나 | 실행하고 화면의 번호를 도와주는 쪽에 불러 줍니다. 설치 없이 바로 됩니다. 계속 쓸 PC 라면 설치 파일을 권합니다. 다 끝나면 <b>프로그램 종료</b>. |
-| <b>무인 PC</b> — 사람이 없거나, 재부팅·로그아웃·잠금 상태에서도 접속해야 함 | 설치 파일 또는 zip 전체 (<code>itda.exe</code> + <code>P2P.AgentSvc.exe</code>) | <a href="#service">항상 원격지원 받기</a>를 켭니다. 이후에는 서비스 번호 + 정해 둔 접속 비밀번호로 접속. |
+| <b>일반 PC</b> — 사용자가 앞에 앉아서 도움을 받음 | `itda.exe` 하나 | 실행하고 화면의 번호를 도와주는 쪽에 불러 줍니다. 설치 없이 바로 됩니다. 계속 쓸 PC 라면 설치 파일을 권합니다. 다 끝나면 <b>프로그램 종료</b>. |
+| <b>무인 PC</b> — 사람이 없거나, 재부팅·로그아웃·잠금 상태에서도 접속해야 함 | 설치 파일 또는 zip 전체 (`itda.exe` + `P2P.AgentSvc.exe`) | <a href="#service">항상 원격지원 받기</a>를 켭니다. 이후에는 서비스 번호 + 정해 둔 접속 비밀번호로 접속. |
 | <b>Windows Server</b>, 원격 데스크톱(mstsc)으로만 관리하는 PC | 설치 파일 또는 zip 전체 | <b>반드시</b> 항상 원격지원 받기로 설치합니다. itda.exe 만 실행해 두면 원격 데스크톱 창을 닫는 순간 화면을 보낼 수 없습니다. |
-| <b>도와주는 PC</b> (운영자) | <code>itda.exe</code> 하나 | 상대 번호와 비밀번호만 있으면 접속합니다. 따로 설정할 것은 없습니다. |
+| <b>도와주는 PC</b> (운영자) | `itda.exe` 하나 | 상대 번호와 비밀번호만 있으면 접속합니다. 따로 설정할 것은 없습니다. |
 
-> 받는 곳: <code>itda.exe</code> 는 <code>https://github.com/shincad/itda-releases/releases/latest/download/itda.exe</code> (항상 최신판), 설치 파일 <code>itda_setup_버전.exe</code> 와 zip <code>itda_날짜.zip</code> 은 <code>https://github.com/shincad/itda-releases/releases/latest</code> 에서 받습니다. 받은 파일을 처음 실행할 때 “Windows의 PC 보호” 창이 뜨면 <b>추가 정보 → 실행</b>을 누릅니다.
+> 받는 곳: `itda.exe` 는 `https://github.com/shincad/itda-releases/releases/latest/download/itda.exe` (항상 최신판), 설치 파일 `itda_setup_버전.exe` 와 zip `itda_날짜.zip` 은 `https://github.com/shincad/itda-releases/releases/latest` 에서 받습니다. 받은 파일을 처음 실행할 때 “Windows의 PC 보호” 창이 뜨면 <b>추가 정보 → 실행</b>을 누릅니다.
 
 ### 설치 파일로 설치하기 (권장)
 
-1. <code>itda_setup_버전.exe</code> 를 실행합니다. 관리자 권한 확인 창이 뜨면 <b>예</b>를 누릅니다.
-2. 설치 폴더를 확인합니다. 기본은 <code>C:\itda</code> 입니다.
+1. `itda_setup_버전.exe` 를 실행합니다. 관리자 권한 확인 창이 뜨면 <b>예</b>를 누릅니다.
+2. 설치 폴더를 확인합니다. 기본은 `C:\itda` 입니다.
 3. 설치가 끝나면 <b>지금 itda 실행</b>을 켠 채 마칩니다. 다음부터는 바탕화면이나 시작 메뉴의 itda 로 엽니다. 이 설명서도 시작 메뉴에 들어 있습니다.
 
 - 이미 itda 를 쓰던 PC 에 설치해도 <b>번호와 설정은 그대로</b>입니다. 다른 폴더에서 실행 중이던 itda 가 있으면 닫고 그 번호를 옮겨 옵니다.
@@ -46,17 +46,17 @@
 
 ### zip 으로 받았을 때
 
-1. 받은 <code>itda_날짜.zip</code> 의 압축을 원하는 폴더에 풉니다. (예: <code>C:\itda</code>)
-2. <code>itda.exe</code> 를 실행합니다. 관리자 권한 확인 창이 뜨면 <b>예</b>를 누릅니다.
+1. 받은 `itda_날짜.zip` 의 압축을 원하는 폴더에 풉니다. (예: `C:\itda`)
+2. `itda.exe` 를 실행합니다. 관리자 권한 확인 창이 뜨면 <b>예</b>를 누릅니다.
 3. 창을 닫아도 오른쪽 아래 트레이에서 계속 동작합니다. 완전히 끄려면 <b>프로그램 종료</b>를 누르세요.
 
 | 파일 | 용도 |
 |---|---|
-| <code>itda.exe</code> | 프로그램 본체 (받기·접속하기 모두) |
-| <code>P2P.AgentSvc.exe</code> | “항상 원격지원 받기” 기능용. 직접 실행하지 않아도 됩니다. |
-| <code>itda.config.json</code> | 서버 주소 등 설정. 보통 고칠 필요가 없습니다. |
+| `itda.exe` | 프로그램 본체 (받기·접속하기 모두) |
+| `P2P.AgentSvc.exe` | “항상 원격지원 받기” 기능용. 직접 실행하지 않아도 됩니다. |
+| `itda.config.json` | 서버 주소 등 설정. 보통 고칠 필요가 없습니다. |
 
-> 같은 폴더에 <code>agent_code.txt</code>(이 PC 번호), <code>history.json</code>(접속 이력), <code>itda.log</code>(기록)가 자동으로 생깁니다. 다른 PC 로 폴더를 통째로 복사하면 번호가 같아지니 <code>agent_code.txt</code>, <code>agent_key.dat</code>(번호 확인용 키)는 빼고 복사하세요. 그대로 복사했더라도 나중에 켠 PC 가 자동으로 새 번호를 받습니다.
+> 같은 폴더에 `agent_code.txt`(이 PC 번호), `history.json`(접속 이력), `itda.log`(기록)가 자동으로 생깁니다. 다른 PC 로 폴더를 통째로 복사하면 번호가 같아지니 `agent_code.txt`, `agent_key.dat`(번호 확인용 키)는 빼고 복사하세요. 그대로 복사했더라도 나중에 켠 PC 가 자동으로 새 번호를 받습니다.
 
 <img src="images/manual/01.png" alt="메인 화면 — 왼쪽: 받기·접속하기, 오른쪽: 최근 접속" width="900">
 
@@ -85,7 +85,7 @@
 
 - <b>번호·비밀번호 복사</b>: 두 값을 한 줄로 복사합니다. 메신저나 문자에 붙여넣으면 됩니다.
 - <b>비밀번호 새로 만들기</b>: 지금 비밀번호를 바꿉니다. 이전 비밀번호로는 더 이상 접속할 수 없습니다.
-- 비밀번호는 영문 소문자·숫자 8자리입니다(예: <code>k7m2 x9pq</code>). 불러 줄 때 띄어쓰기와 대소문자는 신경 쓰지 않아도 됩니다.
+- 비밀번호는 영문 소문자·숫자 8자리입니다(예: `k7m2 x9pq`). 불러 줄 때 띄어쓰기와 대소문자는 신경 쓰지 않아도 됩니다.
 - 비밀번호는 itda 를 다시 켤 때마다 새로 만들어집니다. 항상 같은 비밀번호를 쓰려면 <a href="#settings">고정 비밀번호</a>를 설정하세요.
 
 <a id="connect"></a>
@@ -176,12 +176,12 @@
 
 > 제거하는 순간 itda 원격 접속이 끊깁니다. itda 로 접속한 상태에서 하지 말고, 그 PC 앞에서 하거나 원격 데스크톱으로 들어가서 하세요.
 
-1. 설치할 때 쓴 폴더의 <code>itda.exe</code> 를 실행하고 ⚙ → <b>항상 원격지원 받기…</b> → <b>끄기</b>를 누릅니다. 끄기가 곧 서비스 제거입니다.<br>명령으로 하려면 관리자 명령 창에서 <code>"C:\Program Files\itda\P2P.AgentSvc.exe" --uninstall</code>
+1. 설치할 때 쓴 폴더의 `itda.exe` 를 실행하고 ⚙ → <b>항상 원격지원 받기…</b> → <b>끄기</b>를 누릅니다. 끄기가 곧 서비스 제거입니다.<br>명령으로 하려면 관리자 명령 창에서 `"C:\Program Files\itda\P2P.AgentSvc.exe" --uninstall`
 2. <b>프로그램 종료</b>로 itda 창도 끕니다.
-3. 명령 창에서 <code>sc query itda.agent</code> 를 실행해 “지정된 서비스가 설치되어 있지 않습니다”(1060)가 나오는지 확인합니다. <code>STOPPED</code> 는 멈추기만 한 상태입니다.
-4. 파일은 자동으로 지워지지 않습니다. 더 쓰지 않으면 <code>C:\Program Files\itda\</code>, 압축을 풀었던 폴더와 zip, 설치에 쓴 비밀번호 파일, <code>%LOCALAPPDATA%\itda\</code> 를 직접 삭제하세요. 마지막 폴더에는 작업일지도 들어 있으니, 다른 PC 에 접속하던 PC 라면 먼저 내보내세요.
+3. 명령 창에서 `sc query itda.agent` 를 실행해 “지정된 서비스가 설치되어 있지 않습니다”(1060)가 나오는지 확인합니다. `STOPPED` 는 멈추기만 한 상태입니다.
+4. 파일은 자동으로 지워지지 않습니다. 더 쓰지 않으면 `C:\Program Files\itda\`, 압축을 풀었던 폴더와 zip, 설치에 쓴 비밀번호 파일, `%LOCALAPPDATA%\itda\` 를 직접 삭제하세요. 마지막 폴더에는 작업일지도 들어 있으니, 다른 PC 에 접속하던 PC 라면 먼저 내보내세요.
 
-설치할 때 바꾼 Windows 정책(원격 Ctrl+Alt+Del 허용)은 제거하면서 원래 값으로 돌아갑니다. 잠시만 막으려면 제거 대신 관리자 명령 창에서 <code>sc stop itda.agent</code> 와 <code>sc config itda.agent start= disabled</code> 를 실행합니다. 다시 쓸 때는 <code>sc config itda.agent start= auto</code>, <code>sc start itda.agent</code> 순서입니다.
+설치할 때 바꾼 Windows 정책(원격 Ctrl+Alt+Del 허용)은 제거하면서 원래 값으로 돌아갑니다. 잠시만 막으려면 제거 대신 관리자 명령 창에서 `sc stop itda.agent` 와 `sc config itda.agent start= disabled` 를 실행합니다. 다시 쓸 때는 `sc config itda.agent start= auto`, `sc start itda.agent` 순서입니다.
 
 <a id="settings"></a>
 
@@ -193,7 +193,7 @@
 | 시작 시 트레이로 최소화 | 켜질 때 창 없이 트레이로 바로 들어갑니다. |
 | 항상 원격지원 받기… | <a href="#service">6장</a> 참고 |
 | 고정 비밀번호 설정… | 임시 비밀번호 대신 쓸 수 있는 고정 비밀번호. 이 PC 의 이 Windows 계정에서만 풀리도록 암호화해 저장합니다. |
-| 접속할 때 내 승인 받기 | 켜 두면 비밀번호가 맞아도 이 PC 에 <b>“원격 접속 요청”</b> 창이 떠서 <b>허용</b>을 눌러야 접속됩니다. 30초 안에 누르지 않으면 자동으로 거절합니다. “항상 원격지원 받기”가 켜져 있으면 서비스에도 함께 적용되며, 로그인 화면처럼 이 PC 에 로그인한 사람이 없을 때는 승인 없이 접속됩니다(설정 파일 <code>ApprovalWhenNoUser</code> 로 바꿀 수 있음). |
+| 접속할 때 내 승인 받기 | 켜 두면 비밀번호가 맞아도 이 PC 에 <b>“원격 접속 요청”</b> 창이 떠서 <b>허용</b>을 눌러야 접속됩니다. 30초 안에 누르지 않으면 자동으로 거절합니다. “항상 원격지원 받기”가 켜져 있으면 서비스에도 함께 적용되며, 로그인 화면처럼 이 PC 에 로그인한 사람이 없을 때는 승인 없이 접속됩니다(설정 파일 `ApprovalWhenNoUser` 로 바꿀 수 있음). |
 | 비밀번호 없는 접속 요청 받기 | 켜 두면(기본) 상대가 비밀번호 없이 번호만으로 요청해도 이 PC 에 <b>“원격 접속 요청”</b> 창이 뜨고, <b>허용</b>을 눌러야만 접속됩니다. 모르는 사람의 요청이면 <b>거절</b>하세요. 10분 안에 3번 거절하면 10분 동안 비밀번호 없는 요청을 받지 않습니다. 끄면 비밀번호를 아는 사람만 접속할 수 있습니다. “항상 원격지원 받기”로 켜 둔 PC 는 언제나 비밀번호가 필요합니다. |
 | 세션 끝날 때 작업일지 쓰기 | 켜 두면(기본) 원격 창을 닫을 때 <b>작업일지</b> 창이 떠서 작업 구분과 조치 내용을 적습니다. 아래 “작업일지” 참고. |
 | 작업일지 내보내기… | 기간을 골라 작업일지를 엑셀(.xlsx)로 저장합니다. |
@@ -217,7 +217,7 @@
 - 접속 직후와 창을 닫기 직전 화면이 자동으로 캡처됩니다. 중간에 남기고 싶은 화면은 툴바의 <b>캡처</b> 버튼을 누르세요.
 - 원격 창을 닫으면 <b>작업일지</b> 창이 뜹니다. 작업 구분(점검·장애 조치·설치·기타)을 고르고 조치 내용을 적어 <b>저장</b>하세요. <b>건너뛰기</b>를 눌러도 접속 시각·대상·캡처는 남습니다.
 - ⚙ → <b>작업일지 내보내기…</b> 에서 기간을 고르면 엑셀 파일 하나로 저장됩니다. 첫 시트 “작업일지”는 건별 표(일시·소요 시간·대상 PC·작업 구분·조치 내용), 둘째 시트 “증적”은 건별 캡처 화면입니다.
-- 기록은 이 PC 의 <code>%LOCALAPPDATA%\itda\worklog\연월\</code> 폴더에 있습니다 (건마다 .json 과 캡처 .png).
+- 기록은 이 PC 의 `%LOCALAPPDATA%\itda\worklog\연월\` 폴더에 있습니다 (건마다 .json 과 캡처 .png).
 
 <img src="images/manual/07.png" alt="원격 창을 닫으면 뜨는 작업일지 창" width="460">
 
@@ -243,7 +243,7 @@ PC 에 문제가 있을 때 오류 기록·멈춘 서비스·디스크·메모�
 <sub>이 PC 진단 저장 창</sub>
 
 - 읽기만 하고 PC 의 설정은 바꾸지 않습니다. 저장을 누르기 전에는 어디에도 보내지 않습니다. 인터넷이 안 되어도 쓸 수 있습니다.
-- 비밀번호·이름·이메일·전화번호 등은 <code>&lt;USER_1&gt;</code> 같은 기호로 가립니다. 모두 걸러지지는 않을 수 있으니 저장하기 전에 확인하세요.
+- 비밀번호·이름·이메일·전화번호 등은 `<USER_1>` 같은 기호로 가립니다. 모두 걸러지지는 않을 수 있으니 저장하기 전에 확인하세요.
 
 > 기관·고객사 PC 의 기록은 그곳의 승인 없이 외부 AI 에 올리지 마세요. AI 의 답은 참고용이며, 조치하기 전에 사람이 확인해야 합니다.
 
@@ -296,19 +296,19 @@ PC 에 문제가 있을 때 오류 기록·멈춘 서비스·디스크·메모�
 
 ## 9. 관리자용
 
-### 설정 파일 <code>itda.config.json</code>
+### 설정 파일 `itda.config.json`
 
 | 항목 | 설명 |
 |---|---|
-| <code>ServerHost</code>, <code>ServerPort</code>, <code>UseTls</code> | 시그널링 서버 (기본: 운영 서버, 5871, true) |
-| <code>AccessPassword</code> | 무인 접속 비밀번호(8자 이상). “항상 원격지원 받기”는 설정 창에서 정하면 설치 폴더 설정에 저장되고, 서비스가 처음 시작할 때 암호화된 해시(<code>AccessPasswordHash</code>)로 바꾸고 원문은 지웁니다. |
-| <code>StartMinimized</code> | 시작 시 트레이로 |
-| <code>AutoUpdate</code> | <code>false</code> 면 업데이트 확인을 하지 않습니다 (폐쇄망 등). |
-| <code>UpdateUrl</code> | 업데이트 배포 정보 주소 (비우면 기본 배포처) |
-| <code>RequireApproval</code> | <code>true</code> 면 접속할 때마다 이 PC 의 승인 창에서 허용해야 합니다 (⚙ “접속할 때 내 승인 받기”와 같음, 기본 <code>false</code>). |
-| <code>ApprovalWithoutPassword</code> | <code>true</code>(기본) 면 비밀번호 없는 요청도 승인 창에서 허용해 접속할 수 있습니다. <code>false</code> 면 비밀번호가 꼭 필요합니다. |
-| <code>ApprovalWhenNoUser</code> | 승인을 켠 PC 에 로그인한 사람이 없을 때: <code>allow</code>(기본, 승인 없이 접속) 또는 <code>deny</code>(거절) |
-| <code>WorkLogPrompt</code> | 세션이 끝날 때 작업일지 창을 띄울지 (기본 <code>true</code>) |
+| `ServerHost`, `ServerPort`, `UseTls` | 시그널링 서버 (기본: 운영 서버, 5871, true) |
+| `AccessPassword` | 무인 접속 비밀번호(8자 이상). “항상 원격지원 받기”는 설정 창에서 정하면 설치 폴더 설정에 저장되고, 서비스가 처음 시작할 때 암호화된 해시(`AccessPasswordHash`)로 바꾸고 원문은 지웁니다. |
+| `StartMinimized` | 시작 시 트레이로 |
+| `AutoUpdate` | `false` 면 업데이트 확인을 하지 않습니다 (폐쇄망 등). |
+| `UpdateUrl` | 업데이트 배포 정보 주소 (비우면 기본 배포처) |
+| `RequireApproval` | `true` 면 접속할 때마다 이 PC 의 승인 창에서 허용해야 합니다 (⚙ “접속할 때 내 승인 받기”와 같음, 기본 `false`). |
+| `ApprovalWithoutPassword` | `true`(기본) 면 비밀번호 없는 요청도 승인 창에서 허용해 접속할 수 있습니다. `false` 면 비밀번호가 꼭 필요합니다. |
+| `ApprovalWhenNoUser` | 승인을 켠 PC 에 로그인한 사람이 없을 때: `allow`(기본, 승인 없이 접속) 또는 `deny`(거절) |
+| `WorkLogPrompt` | 세션이 끝날 때 작업일지 창을 띄울지 (기본 `true`) |
 
 ### 명령으로 설치·제거 (여러 PC 일괄 배포)
 
@@ -319,7 +319,7 @@ P2P.AgentSvc.exe --uninstall    제거
 P2P.AgentSvc.exe --install --silent --password-file 비번.txt    창 없이 설치 (무인 배포)
 ```
 
-무인 설치는 관리자 권한 명령 창이나 배포 스크립트에서 씁니다. 비밀번호는 파일 첫 줄(<code>--password-file</code>), 표준 입력 첫 줄(<code>--password-stdin</code>), 또는 <code>--password 값</code> 으로 줍니다. 결과는 화면에 <code>OK &lt;번호&gt;</code> / <code>FAIL &lt;이유&gt;</code> 로 나오고 <code>itda_install.log</code> 에도 남습니다.
+무인 설치는 관리자 권한 명령 창이나 배포 스크립트에서 씁니다. 비밀번호는 파일 첫 줄(`--password-file`), 표준 입력 첫 줄(`--password-stdin`), 또는 `--password 값` 으로 줍니다. 결과는 화면에 `OK <번호>` / `FAIL <이유>` 로 나오고 `itda_install.log` 에도 남습니다.
 
 | 종료 코드 | 뜻 |
 |---|---|
@@ -329,17 +329,17 @@ P2P.AgentSvc.exe --install --silent --password-file 비번.txt    창 없이 설
 | 3 | 비밀번호 8자 미만 |
 | 4 | 관리자 권한 아님 |
 
-설치 위치는 <code>C:\Program Files\itda\</code>, 서비스 이름은 <code>itda.agent</code> 입니다. 명령으로 설치할 때는 <code>itda.config.json</code> 에 <code>AccessPassword</code> 를 미리 넣어 두세요.
+설치 위치는 `C:\Program Files\itda\`, 서비스 이름은 `itda.agent` 입니다. 명령으로 설치할 때는 `itda.config.json` 에 `AccessPassword` 를 미리 넣어 두세요.
 
 ### 기록(로그) 위치
 
 | 대상 | 위치 |
 |---|---|
-| itda 창 | itda.exe 옆 <code>itda.log</code> |
-| 항상 원격지원 받기 (서비스·화면) | <code>C:\Program Files\itda\itda_svc.log</code>, <code>itda_worker.log</code> |
-| 클립보드 도우미 | <code>%LOCALAPPDATA%\itda\itda_clip.log</code> |
-| 작업일지 (접속한 PC) | <code>%LOCALAPPDATA%\itda\worklog\연월\</code> — 건마다 .json 과 캡처 .png |
-| 서버 접속 기록 (감사) | 서버 폴더 <code>logs\audit-yyyyMMdd.jsonl</code> — 누가 언제 어느 PC 에 접속했는지, 승인·거절, 세션 시간. 1년 보관 |
+| itda 창 | itda.exe 옆 `itda.log` |
+| 항상 원격지원 받기 (서비스·화면) | `C:\Program Files\itda\itda_svc.log`, `itda_worker.log` |
+| 클립보드 도우미 | `%LOCALAPPDATA%\itda\itda_clip.log` |
+| 작업일지 (접속한 PC) | `%LOCALAPPDATA%\itda\worklog\연월\` — 건마다 .json 과 캡처 .png |
+| 서버 접속 기록 (감사) | 서버 폴더 `logs\audit-yyyyMMdd.jsonl` — 누가 언제 어느 PC 에 접속했는지, 승인·거절, 세션 시간. 1년 보관 |
 
 > 클립보드 내용과 로그인 화면에서 친 키는 기록하지 않습니다.
 
